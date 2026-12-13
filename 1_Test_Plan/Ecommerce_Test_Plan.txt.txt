@@ -1,0 +1,109 @@
+TEST PLAN DOCUMENT
+
+Project Title
+
+E-Commerce Web Application – Manual Testing
+
+1. Introduction
+
+The purpose of this project is to perform manual testing on the Practice Software Testing (ToolShop) e-commerce demo website to verify its functionality,usability, and reliability, and to identify and document defects using jira.
+
+2. Project Details
+
+* Application Name: Practice software testing website
+* Website URL: https://practicesoftwaretesting.com/
+* Application Type: E-Commerce Website
+* Testing Type: Manual Testing
+* Bug Tracking Tool: Jira
+* Documentation Tool: Microsoft Excel
+* Browser: Microsoft Edge
+
+3. Testing Objectives
+
+* Verify website functionality.
+* Identify defects and errors.
+* Validate user interactions.
+* Check product search functionality.
+* Verify shopping cart operations.
+* Test checkout workflow where available.
+* Ensure the application behaves as expected.
+
+4. Testing Scope
+
+The following modules will be tested:
+
+4. Testing Scope
+
+The following modules are included in the testing scope:
+
+1. Home Page
+2. User Registration
+3. User Login
+4. Product Search
+5. Product Details
+6. Category Filtering
+7. Brand Filtering
+8. Product Sorting
+9. Shopping Cart
+10. Checkout and Billing
+11. Payment and Order Confirmation
+12. Product Comparison
+13. Logout
+
+5. Testing Types
+
+* Functional Testing
+* Smoke Testing
+* Positive Testing
+* Negative Testing
+* UI Testing
+* Basic Usability Testing
+* End-to-End Workflow Testing
+
+6. Testing Environment
+
+* Operating System: Windows 11
+* Browser: Google Chrome
+* Application: Toolshop – Practice Software Testing
+* Application URL: https://practicesoftwaretesting.com/
+* Testing Approach: Manual Testing
+* Environment Type: Demo Web Application
+
+7. Tools Used
+
+* Jira – Defect Tracking and Management
+* Microsoft Excel – Test Case Documentation and Execution
+* Web Browser – Web Application Testing
+* WPS Office – Test Reports and Documentation
+* Screenshot Tool – Defect Evidence Collection
+* GitHub – Project Repository 
+
+8. Entry Criteria
+
+* Application should be accessible.
+* Testing environment should be ready.
+* Test scenarios should be prepared.
+
+9. Exit Criteria
+
+* All planned 45 test cases should be attempted.
+* Passed, failed and blocked test cases should be documented.
+* Identified defects should be reported in Jira.
+* Defect evidence should be collected.
+* Test execution and summary reports should be completed.
+* Unresolved defects and testing limitations should be documented.
+
+10. Deliverables
+
+* Test Plan Document
+* Test Scenarios and 45 Test Cases
+* Bug Report Document
+* Jira Defect Records
+* Defect Evidence Screenshots
+* Test Execution Report
+* Test Summary Report
+* Requirement Traceability Matrix (RTM) – Planned
+
+11. Conclusion
+
+This project aims to provide practical experience in manual software testing through the Toolshop e-commerce web application. It covers test planning, test case design, test execution, defect identification, Jira defect tracking, evidence collection and test reporting using a structured QA process.
